@@ -1,0 +1,144 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="Nghiêm Minh professional portfolio" />
+    <title>Portfolio | Nghiêm Minh</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <a class="brand" href="index.html">MN<span>.</span></a
+      ><button class="menu" aria-expanded="false">Menu</button>
+      <nav>
+        <a href="index.html">Home</a><a href="about.html">About</a
+        ><a href="work.html">Work</a><a href="journey.html">Journey</a
+        ><a href="notes.html">Notes</a><a href="contact.html">Contact</a>
+      </nav>
+      <button class="theme" aria-label="Change colour theme">◐</button>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <div class="portfolio-effect-container">
+          <div class="pf-top-badge">
+            <div class="pf-circle-outline"></div>
+            <div class="pf-year-tag">2026</div>
+          </div>
+
+          <div class="pf-title-wrapper">
+            <h1 class="pf-main-title">Portfolio</h1>
+            <div class="pf-glass-capsule pf-glass-1"></div>
+            <div class="pf-glass-capsule pf-glass-2"></div>
+          </div>
+
+          <div class="pf-bottom-badge">
+            <div class="pf-circle-filled"></div>
+            <div class="pf-name-tag">Huỳnh Thị Nghiêm Minh · GCS240245</div>
+          </div>
+        </div>
+
+        <p class="lead">
+          "I'm Nghiêm Minh, currently studying Information Technology at Greenwich University."
+        </p>
+        <a class="button" href="work.html">View selected work ↗</a>
+        <div class="orbit" aria-hidden="true">
+          <img src='assets/logo.webp' alt="Logo" class="orbit-img" />
+        </div>
+        </section>
+      
+      <!-- NHỚ CHÈN THÊM ĐOẠN SVG ĐƯỢC GIẤU NÀY Ở BẤT KỲ ĐÂU TRONG THẺ <body> (VÍ DỤ DƯỚI CÙNG TRANG) -->
+      <!-- Bộ lọc này có nhiệm vụ tạo độ nhám hạt cát chân thực cho lớp kính di chuyển -->
+      <svg width="0" height="0" style="position: absolute; pointer-events: none;">
+        <filter id="grainy-glass">
+          <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" result="noise" />
+          <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.15 0" in="noise"
+            result="coloredNoise" />
+          <feComposite operator="in" in2="SourceGraphic" result="monoNoise" />
+          <feBlend mode="screen" in="SourceGraphic" in2="monoNoise" />
+        </filter>
+      </svg>
+      <section class="split">
+        <p class="eyebrow">01 / INTRODUCTION</p>
+        <div>
+          <h2>A curious builder with a practical streak.</h2>
+          <p>
+            I enjoy finding the right structure, words and interaction. My focus
+            is on interfaces that remove friction rather than add noise.
+          </p>
+          <a class="link" href="about.html">More about me →</a>
+        </div>
+      </section>
+      <section>
+        <div class="heading">
+          <div>
+            <p class="eyebrow">A small selection</p>
+            <h2>Featured projects</h2>
+          </div>
+          <a class="link" href="work.html">All projects →</a>
+        </div>
+        <div class="cards projects">
+          <article class="card" data-kind="web">
+            <img
+              src="assets/full screen.png"
+              alt="web design"
+            />
+            <p class="eyebrow">Web design</p>
+            <h3>Facebook UI Redesign</h3>
+            <p>
+              A modern, dark-mode redesign concept for the Facebook Web profile, focusing on a clean sidebar hierarchy and seamless
+              content feeds
+            </p>
+            <button class="link open" data-project="study">
+              Read case study →
+            </button>
+          </article>
+          <article class="card" data-kind="ux">
+            <img
+              src="assets/Picture1.png"
+              alt="Student Grade Management Application"
+            />
+            <p class="eyebrow">Web application · JS & DOM</p>
+            <h3>Student Grade Management</h3>
+            <p>
+              An interactive academic dashboard for calculating student GPAs, classifying performance, and dynamic data
+              visualization.
+            </p>
+            <button class="link open" data-project="grade">
+              Read case study →
+            </button>
+          </article>
+          <article class="card orange" data-kind="web">
+            <img src="assets/temp.png" alt="Temperature Converter Interface"
+              style="object-fit: contain; object-position: center; background-color: #ffffff;" />
+            <p class="eyebrow">Web Application · JS & DOM</p>
+            <h3>Temperature Converter</h3>
+            <p>
+              A functional web utility for converting temperatures between Fahrenheit and Celsius using JavaScript DOM logic.
+            </p>
+            <button class="link open" data-project="daily">
+              Read case study →
+            </button>
+          </article>
+        </div>
+      </section>
+      <section class="callout">
+        <p class="eyebrow">Currently learning</p>
+        <h2>
+          Better JavaScript, inclusive design and the art of asking useful
+          questions.
+        </h2>
+        <a class="button light" href="journey.html">See my journey ↗</a>
+      </section>
+      
+    
+    </main>
+    <footer>
+      <span>© 2026 Minh Nhiem</span><span>Designed and coded with care.</span
+      ><a href="#main">Back to top ↑</a>
+    </footer>
+  </body>
+</html>

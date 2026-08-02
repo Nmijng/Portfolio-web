@@ -1,0 +1,127 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="Minh Nhiem professional portfolio" />
+    <title>Journey | Minh Nhiem</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <a class="brand" href="index.html">MN<span>.</span></a
+      ><button class="menu" aria-expanded="false">Menu</button>
+      <nav>
+        <a href="index.html">Home</a><a href="about.html">About</a
+        ><a href="work.html">Work</a><a href="journey.html">Journey</a
+        ><a href="notes.html">Notes</a><a href="contact.html">Contact</a>
+      </nav>
+      <button class="theme" aria-label="Change colour theme">◐</button>
+    </header>
+    <main id="main">
+      <section class="page-title">
+        
+        <h1>Educational Journey</h1>
+      </section>
+      <section class="timeline">
+        <article>
+          <p>2024</p>
+          <div>
+            <h2>High School Graduation</h2>
+            <h3>Academic Milestone</h3>
+            <p>
+              Graduated with an outstanding academic record, achieving a GPA of <strong>9.2 / 10.0</strong>.
+            </p>
+          </div>
+        </article>
+        
+        <!--2025  -->
+        <article>
+          <p>2025</p>
+          <div>
+            <h2>Aptis ESOL B2 Certificate</h2>
+            <h3>Language Proficiency</h3>
+            <p>
+              Achieved B2 level qualification in English, demonstrating strong communication skills for academic and
+              professional technical environments.
+            </p>
+            <button type="button" class="link open-cert-btn" data-img="assets/B2.jpg" data-title="Aptis ESOL B2 Certificate">
+              View Certificate ↗
+            </button>
+          </div>
+        </article>
+      
+          <article>
+            <p>January-2026</p>
+            <div>
+              <h2>Best Student Award — Principles Course</h2>
+              <h3>Academic Excellence</h3>
+              <p>
+                Recognized as the top-performing student in Principles of Software Engineering for
+                outstanding academic achievements and coursework performance.
+              </p>
+            </div>
+          </article>
+          
+        <article>
+          <p> May-2026</p>
+          <div>
+            <h2>Independent front-end practice</h2>
+            <h3>Self-directed learning</h3>
+            <p>
+              Creating small projects to improve visual hierarchy, accessibility
+              and confidence with the browser.
+            </p>
+          </div>
+        </article>
+        <article>
+        <p>2026 — present</p>
+        <div>
+          <h2>Computer Systems and Internet Technologies</h2>
+          <h3>University study</h3>
+          <p>
+            Developing practical skills in web technologies, computer systems,
+            digital ethics and problem solving.
+          </p>
+          <ul>
+            <li>Built responsive multi-page websites</li>
+            <li>Practised semantic HTML and modern CSS layouts</li>
+            <li>Explored JavaScript interactions and validation</li>
+          </ul>
+        </div>
+        </article>
+        
+      </section>
+      <section class="skills">
+        <p class="eyebrow">Skills</p>
+        <div>
+          <span>HTML</span><span>CSS Grid</span><span>Flexbox</span
+          ><span>JavaScript</span><span>Figma</span><span>Git</span
+          ><span>Accessibility</span> <span>Python</span>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span>© 2026 Minh Nhiem</span>
+      <a href="#main">Back to top ↑</a>
+    </footer>
+    <!-- Khung Pop-up hiển thị ảnh -->
+    <dialog id="cert-dialog">
+      <div style="padding: 10px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+          <h2 id="cert-title" style="margin: 0; font-size: 1.25rem;">Certificate Preview</h2>
+          <button type="button" id="close-cert-btn"
+            style="background: none; border: none; font-size: 1.5rem; cursor: pointer; color: inherit;">&times;</button>
+        </div>
+        <div style="max-height: 75vh; overflow-y: auto; text-align: center;">
+          <img id="cert-image" src="" alt="Certificate"
+            style="max-width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--line);" />
+        </div>
+      </div>
+    </dialog>
+    
+    
+  </body>
+</html>
